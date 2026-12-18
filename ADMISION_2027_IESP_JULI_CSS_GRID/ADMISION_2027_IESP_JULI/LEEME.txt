@@ -1,0 +1,20 @@
+ADMISIÓN 2027 - IESP JULI
+
+CONTENIDO
+- index.html: página principal.
+- estilos.css: diseño y colores de la página.
+- imagenes/logo-instituto.jfif: insignia institucional proporcionada.
+
+CÓMO ABRIR
+1. Extrae el archivo ZIP.
+2. Abre la carpeta ADMISION_2027_IESP_JULI en Visual Studio Code.
+3. Abre index.html en tu navegador (o usa la extensión Live Server).
+4. Mantén la carpeta imagenes junto a index.html para que se vea el logotipo.
+
+TECNOLOGÍAS
+Solo HTML5 y CSS3, utilizando CSS Grid para distribuir el encabezado, las secciones, las tarjetas de carreras y el pie de página. También se usa Flexbox en elementos internos. No utiliza Java ni JavaScript.
+
+IMPORTANTE
+Los requisitos y las fechas del proceso de admisión están marcados como información por confirmar.
+El formulario es únicamente visual y no guarda ni envía inscripciones. Para recibir datos reales,
+se debe conectar posteriormente a un backend o servicio autorizado por el instituto.
