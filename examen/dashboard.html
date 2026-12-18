@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de administracion</title>
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>GESTION TI</h2>
+            <p class="subtitulo-menu">Panel administravivo</p>
+            <nav>
+                <a href="#" class="activo">🚞Inicio</a>
+                <a href="#">👩‍💻Usuarios</a>
+                <a href="#">💻Equipos</a>
+                <a href="#">☑Reportes</a>
+                <a href="#">⚙Mantenimiento</a>
+                <a href="#">🔧Configuracion</a>
+            </nav>
+                   <div class="usuario-menu">
+            <small>ADMINISTRADOR</small>
+            <p>Panel de gestión</p>
+        </div>
+        </aside>
+               <div class="usuario-menu">
+            <small>ADMINISTRADOR</small>
+            <p>Panel de gestión</p>
+        </div>
+        </aside>
+
+    <main class="contenido">
+
+        <header class="encabezado">
+
+            <div>
+                <h1>Panel de Administración - MARIA</h1>
+                <p>Bienvenido al sistema de gestión de equipos tecnológicos</p>
+            </div>
+
+            <div class="perfil">
+                <div class="avatar">AD</div>
+                <div>
+                    <strong>Administrador</strong>
+                    <small>Maria Yabar</small>
+                </div>
+            </div>
+
+        </header>
+
+        <section class="resumen">
+
+            <h3>Resumen general</h3>
+            <p class="descripcion">
+                Desde este panel puedes supervisar los equipos informáticos
+                y sus indicadores técnicos.
+            </p>
+
+            <div class="tarjetas">
+
+                <div class="tarjeta azul">
+                    <span class="icono">💻Equipos</span>
+                    <p>Total de equipos</p>
+                    <h2>120</h2>
+                    <small>Equipos registrados</small>
+                </div>
+
+                <div class="tarjeta verde">
+                    <span class="icono">✔️</span>
+                    <p>Equipos operativos</p>
+                    <h2>95</h2>
+                    <small>En funcionamiento</small>
+                </div>
+
+                <div class="tarjeta naranja">
+                    <span class="icono">⚒️</span>
+                    <p>En mantenimiento</p>
+                    <h2>15</h2>
+                    <small>Requieren atención</small>
+                </div>
+
+                 <div class="tarjeta morado">
+                    <span class="icono">🔄</span>
+                    <p>Equipos Obsoletos</p>
+                    <h2>10</h2>
+                    <small>Equipos por renovar</small>
+                </div>
+
+                 <div class="tarjeta rojo">
+                    <span class="icono">⚠️</span>
+                    <p>Incidencias pendientes</p>
+                    <h2>10</h2>
+                    <small>Equipos por resolver</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TABLA -->
+        <section class="tabla-seccion">
+
+            <h3>Últimos equipos registrados</h3>
+
+            <div class="tabla-scroll">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Equipo</th>
+                            <th>Área</th>
+                            <th>Fecha de Ingreso</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>EQ-001</td>
+                            <td>Computadora Dell</td>
+                            <td>Administración</td>
+                            <td>05/11/2026</td>
+                            <td><span class="estado operativo">Operativo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EQ-002</td>
+                            <td>Laptop HP</td>
+                            <td>Contabilidad</td>
+                            <td>08/11/2026</td>
+                            <td><span class="estado obsoleto">Obsoleto</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EQ-003</td>
+                            <td>Computadora Lenovo</td>
+                            <td>Informática</td>
+                            <td>10/11/2026</td>
+                            <td><span class="estado operativo">Operativo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EQ-004</td>
+                            <td>Impresora Epson</td>
+                            <td>Secretaría</td>
+                            <td>12/11/2026</td>
+                            <td><span class="estado mantenimiento">Mantenimiento</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>EQ-005</td>
+                            <td>Computadora HP</td>
+                            <td>APSTI</td>
+                            <td>13/11/2026</td>
+                            <td><span class="estado resolver">Resolver</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 APSTI IV - MARIA-GESTION-TI
+        </footer>
+
+    </main>
+
+
+    </div>
+    
+</body>
+</html>
